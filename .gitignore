@@ -1,3 +1,19 @@
+# secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# local data and outputs
+data/raw/
+*.sqlite
+*.db
+.DS_Store
+
+# notebooks: keep outputs out of Git history if they contain keys or large dumps
+# (consider `nbstripout` before committing notebooks)
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
