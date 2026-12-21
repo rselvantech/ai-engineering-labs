@@ -1,0 +1,17 @@
+# Status: <topic>
+- Track / folder:
+- Topic type (L3 topics): build | conceptual (fixed up front; only I change it, with a reason)
+- Primary source and status (V, S or L):
+- Target level / achieved level:
+- State: Not started | In progress | Understood | Practised | Needs revision | Completed
+- Last updated:
+- Hours: estimated <n> / actual <n>
+- Source check at session start (content, date, cost, fit for stage): <result, or "estimate pending">
+- Covered:
+- Still unclear:
+- Next step:
+- Evidence links (notes, notebooks, decision records):
+- Prerequisites and their states:
+- Gap-check rule: a failed prerequisite gap check is reported in Shared updates, and I set that prerequisite topic to Needs revision
+- Review dates (about +7 and +30 days, L3-L4 topics only):
+- Shared updates:
